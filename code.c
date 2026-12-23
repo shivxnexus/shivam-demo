@@ -1,7 +1,7 @@
 #include <stdio.h>
 int main () {
 
-    int x ;
+    char x ;
      printf("enter the character x : ");
 
      scanf("%c", &x);
